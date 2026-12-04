@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Advent of Code puzzle inputs (niet openbaar delen)
+**/input/*.txt
