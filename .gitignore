@@ -11,3 +11,5 @@ wheels/
 
 # Advent of Code puzzle inputs (niet openbaar delen)
 **/input/*.txt
+
+.DS_Store

@@ -8,7 +8,16 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
     "numpy>=2.5.5",
+    "pyamaze>=1.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "shapely>=2.2.0",
+    "sympy>=1.14.0",
+    "tqdm>=4.70.1",
+    "z3-solver>=5.4.2.0",
 ]
 
 [project.scripts]
