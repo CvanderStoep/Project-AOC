@@ -21,7 +21,10 @@ def compute_part_one(file_name: str) -> int:
 
 def compute_part_two(file_name: str) -> int:
     content = read_and_parse_input_file(file_name)
-    return 2
+    counts = Counter(content)
+    bottom_three = [value for value, _ in counts.most_common()[:-4:-1]]
+
+    return prod(bottom_three)
 
 
 if __name__ == '__main__':
