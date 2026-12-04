@@ -1,3 +1,5 @@
+import numpy as np
+
 def read_and_parse_input_file(file_name: str) -> list:
     with open(file_name) as f:
         content = f.read().splitlines()

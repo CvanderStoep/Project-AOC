@@ -7,7 +7,9 @@ authors = [
     { name = "Carlo van der Stoep", email = "carlo.vanderstoep@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+]
 
 [project.scripts]
 project-aoc = "project_aoc:main"
