@@ -33,11 +33,11 @@ def compute_part_one(file_name: str) -> int:
     return travel_distance(''.join(content))
 
 
-def compute_part_two(file_name: str) -> int:
+def compute_part_two(file_name: str) -> int | str:
     content = read_and_parse_input_file(file_name)
-    return 2
+    return 'not yet implemented'
 
 
 if __name__ == '__main__':
-    print(f"Part I: {compute_part_one('input/input2test.txt')}")
+    print(f"Part I: {compute_part_one('input/input2.txt')}")
     print(f"Part II: {compute_part_two('input/input2.txt')}")

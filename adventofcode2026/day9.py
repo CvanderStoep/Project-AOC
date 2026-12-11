@@ -7,16 +7,16 @@ def read_and_parse_input_file(file_name: str) -> list:
     return content
 
 
-def compute_part_one(file_name: str) -> int:
+def compute_part_one(file_name: str) -> int | str:
     content = read_and_parse_input_file(file_name)
     print(content)
 
-    return 1
+    return 'not yet implemented'
 
 
-def compute_part_two(file_name: str) -> int:
+def compute_part_two(file_name: str) -> int | str:
     content = read_and_parse_input_file(file_name)
-    return 2
+    return 'not yet implemented'
 
 
 if __name__ == '__main__':
